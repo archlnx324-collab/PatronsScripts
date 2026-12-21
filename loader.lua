@@ -8,7 +8,7 @@ local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local LocalPlayer = Players.LocalPlayer
 
-local SOURCE_BASE = "http://127.0.0.1:8765/"
+local SOURCE_BASE = "https://raw.githubusercontent.com/archlnx324-collab/PatronsScripts/main/"
 local Games = {
 	{
 		Name = "Murder Mystery 2",
@@ -30,6 +30,13 @@ local Games = {
 		UniverseId = 601130232,
 		File = "ud_bee_swarm_simulator.lua",
 		Description = "Field farming, blooms, petals, sprouts, tokens, combat dodging and hive conversion.",
+	},
+	{
+		Name = "Dueling Grounds",
+		PlaceId = 94217045453265,
+		UniverseId = 9051406594,
+		File = "ud_dueling_grounds.lua",
+		Description = "Adjustable 1-100% perfect parries, infinite-strength blocking, animation attack detection, timed dodging and range controls.",
 	},
 }
 
